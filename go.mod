@@ -4,7 +4,7 @@ go 1.25
 
 require (
 	github.com/alecthomas/chroma/v2 v2.27.0
-	github.com/spf13/pflag v1.0.10
+	github.com/spf13/pflag v1.1.0
 )
 
 require github.com/dlclark/regexp2/v2 v2.2.1 // indirect
